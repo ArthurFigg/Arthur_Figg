@@ -2,8 +2,44 @@
 
 <p align="center">
   Desenvolvedor back-end em formação, apaixonado por Python, APIs REST e boas práticas de código.<br>
-  Estudando e construindo projetos reais para crescer na área.
+  Estudando e construindo projetos reais para crescer na área.<br>
+  Também meço o que construo: fluxo de desenvolvimento com IA, busca em notas (RAG) e testes, com os resultados publicados.
 </p>
+
+---
+
+## ⭐ Em destaque
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### [FormMaster](https://github.com/ArthurFigg/FormMaster)
+Plataforma web de formulários com triagem automática: a IA sugere perguntas e regras, e quem responde é classificado em grupos.
+
+`Python` `FastAPI` `SQLAlchemy`
+
+</td>
+<td valign="top" width="34%">
+
+### [claude-dev-flow](https://github.com/ArthurFigg/claude-dev-flow)
+Fluxo de desenvolvimento com Claude Code: briefing, specs verificáveis e conferências, para a IA implementar o que foi decidido.
+
+`Claude Code` `PowerShell`
+
+</td>
+<td valign="top" width="33%">
+
+### [rag-ajuste-fino](https://github.com/ArthurFigg/rag-ajuste-fino)
+Ajuste fino do modelo de busca de um RAG, medido contra uma prova de 46 perguntas. Resultado: empate estatístico.
+
+`Python` `sentence-transformers`
+
+</td>
+</tr>
+</table>
+
+Mais medições publicadas em [jardim-rag](https://arthurfigg.github.io/jardim-rag/) e [jardim-testes-que-pegam-erro](https://arthurfigg.github.io/jardim-testes-que-pegam-erro/).
 
 ---
 
