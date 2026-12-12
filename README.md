@@ -2,7 +2,6 @@
 
 <p align="center">
   Desenvolvedor back-end, apaixonado por Python, APIs REST e boas práticas de código.<br>
-  Estudando e construindo projetos reais para crescer na área.<br>
   Também meço o que construo: fluxo de desenvolvimento com IA, busca em notas (RAG) e testes, com os resultados publicados.
 </p>
 
